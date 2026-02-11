@@ -1,0 +1,14 @@
+{
+  "name": "@solana-mwa-injector/chrome-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that injects MWA wallet-standard into web pages",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "Apache-2.0"
+}

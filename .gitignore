@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.tgz
+.DS_Store
+*.log
+
+# Build outputs
+packages/core/dist/
+packages/chrome-extension/lib/mwa-inject.iife*.js
+packages/chrome-extension/dist/
+packages/cdp-cli/dist/
+packages/userscript/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

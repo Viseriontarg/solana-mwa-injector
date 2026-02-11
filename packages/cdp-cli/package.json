@@ -1,0 +1,21 @@
+{
+  "name": "mwa-inject",
+  "version": "1.0.0",
+  "description": "CLI tool to inject Solana MWA into Android Chrome via Chrome DevTools Protocol",
+  "bin": {
+    "mwa-inject": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.0",
+    "@types/ws": "^8.5.10"
+  },
+  "license": "Apache-2.0"
+}

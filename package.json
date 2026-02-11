@@ -1,0 +1,23 @@
+{
+  "name": "solana-mwa-injector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inject @solana-mobile/wallet-standard-mobile into arbitrary mobile web pages for MWA testing",
+  "workspaces": [
+    "packages/core",
+    "packages/chrome-extension",
+    "packages/cdp-cli",
+    "packages/userscript"
+  ],
+  "scripts": {
+    "build": "bash scripts/build-all.sh",
+    "build:core": "npm run build -w packages/core",
+    "build:extension": "npm run build -w packages/chrome-extension",
+    "build:cli": "npm run build -w packages/cdp-cli",
+    "build:userscript": "npm run build -w packages/userscript"
+  },
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
